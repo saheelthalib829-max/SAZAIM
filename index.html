@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="author" content="SAZAIM">
+<meta name="description" content="SAZAIM: ruang digital untuk karya, tugas, dan eksperimen belajar.">
+<meta name="theme-color" content="#14213d">
+<title>SAZAIM</title>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="Assets/Icons/logo.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="Assets/Icons/icon-32.png">
+<link rel="apple-touch-icon" href="Assets/Icons/icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main-content">Langsung ke konten utama</a>
+
+<div id="intro" role="status" aria-label="Memuat">
+  <img src="Assets/Icons/logo.svg" alt="Logo SAZAIM">
+  <div class="word">SAZAIM</div>
+  <div class="bar"><i></i></div>
+  <button id="skipIntro" type="button">Lewati</button>
+</div>
+
+<header>
+  <a class="brand" href="#home"><img src="Assets/Icons/logo.svg" alt="">SAZAIM</a>
+  <nav aria-label="Navigasi utama">
+    <ul>
+      <li><a href="#home">Beranda</a></li>
+      <li><a href="#projects">Karya</a></li>
+      <li><a href="#about">Tentang</a></li>
+      <li><a href="#school">Pendidikan</a></li>
+      <li><button class="toggle" id="modeBtn" type="button" aria-pressed="false">☾ Mode Gelap</button></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main-content">
+  <div id="home">
+    <div>
+      <span class="tag">RUANG KARYA &amp; EKSPLORASI</span>
+      <h1>Karya kecil, <span>langkah besar.</span></h1>
+      <p>SAZAIM adalah ruang digital untuk menyimpan karya, tugas, dan eksperimen belajar, mulai dari dokumen Word, pengolahan data Excel, sampai seni nirmana.</p>
+      <a class="btn" href="#projects">Lihat karya</a>
+    </div>
+    <div class="hero-art"><img src="Assets/Icons/logo.svg" alt="Logo SAZAIM"></div>
+  </div>
+
+  <section id="projects">
+    <div class="kicker">01 · KARYA</div>
+    <h2>Karya Saya</h2>
+    <p class="sub">Kumpulan tugas dan proyek yang sudah saya kerjakan.</p>
+
+    <article class="row">
+      <div class="no">01</div>
+      <a class="media word" href="Assets/Files/SAS_Word_saheel.docx" download aria-label="Unduh file Word">W</a>
+      <div class="info">
+        <span class="cat">FORMAT TEKS</span>
+        <h3><a href="Assets/Files/SAS_Word_saheel.docx" download>Formatting Teks, Word</a></h3>
+        <p>Dokumen Microsoft Word yang menampilkan pengaturan format teks.</p>
+        <a class="act" href="Assets/Files/SAS_Word_saheel.docx" download>Unduh file ↓</a>
+      </div>
+    </article>
+
+    <article class="row">
+      <div class="no">02</div>
+      <a class="media photo" href="Assets/Images/nirmana-op-art.jpg" data-lightbox aria-label="Lihat foto Nirmana Project"><img src="Assets/Images/nirmana-op-art.jpg" alt="Karya nirmana Op Art berupa pola hitam putih melingkar seperti jaring laba-laba"></a>
+      <div class="info">
+        <span class="cat">NIRMANA</span>
+        <h3><a href="Assets/Images/nirmana-op-art.jpg" data-lightbox>Nirmana Project</a></h3>
+        <p>Karya Op Art (Optical Art): pola hitam putih yang memusat ke satu titik sehingga menciptakan ilusi optik.</p>
+        <a class="act" href="Assets/Images/nirmana-op-art.jpg" data-lightbox>Lihat foto →</a>
+      </div>
+    </article>
+
+    <article class="row">
+      <div class="no">03</div>
+      <a class="media xl" href="Assets/Files/sas_exel_saheel.xlsx" download aria-label="Unduh file Excel">X</a>
+      <div class="info">
+        <span class="cat">DATA</span>
+        <h3><a href="Assets/Files/sas_exel_saheel.xlsx" download>Excel, Pengolahan data</a></h3>
+        <p>Karya latihan pengolahan data dan format teks menggunakan Microsoft Excel atau Google Sheets.</p>
+        <a class="act" href="Assets/Files/sas_exel_saheel.xlsx" download>Unduh file ↓</a>
+      </div>
+    </article>
+  </section>
+
+  <section id="about">
+    <div class="kicker">02 · TENTANG</div>
+    <h2>Tentang SAZAIM</h2>
+    <div class="two">
+      <div>
+        <p>SAZAIM adalah website untuk mengumpulkan dan menampilkan karya, proyek, serta eksperimen kreatif yang saya buat.</p>
+        <p>Website ini juga menjadi catatan perjalanan belajar saya di bidang teknologi, pemrograman, desain, dan hal-hal kreatif lainnya.</p>
+      </div>
+      <div class="bio">
+        <img src="Assets/Icons/logo.svg" alt="">
+        <h3>Asal Nama SAZAIM</h3>
+        <p>Nama <strong>SAZAIM</strong> dibuat dari gabungan nama saudara-saudara pembuat website ini. Setiap huruf mewakili mereka, sehingga website ini menjadi karya bersama.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="school">
+    <div class="kicker">03 · PENDIDIKAN</div>
+    <h2>Riwayat Sekolah</h2>
+    <p class="sub">Perjalanan sekolah yang membentuk cara saya belajar.</p>
+    <div class="tl">
+      <article>
+        <span class="status">SEKARANG</span>
+        <h3>SMPIT AL-USWAH SURABAYA</h3>
+        <p>Tempat saya belajar saat ini, sambil mengembangkan minat pada teknologi, pemrograman, dan kreativitas.</p>
+        <a class="link" href="https://us-learning.aluswahsby.sch.id/" target="_blank" rel="noopener">Kunjungi website sekolah ↗</a>
+      </article>
+      <article>
+        <span class="status">DULU</span>
+        <h3>SD AL-IRSYAD SURABAYA</h3>
+        <p>Tempat saya mempelajari berbagai ilmu dasar sebelum melanjutkan ke SMP.</p>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <a class="brand" href="#home"><img src="Assets/Icons/logo.svg" alt="">SAZAIM</a>
+  <div class="links"><a href="#home">Beranda</a><a href="#projects">Karya</a><a href="#about">Tentang</a><a href="#school">Pendidikan</a></div>
+  <div class="copy">© 2026 SAHEEL FARHAD THALIB_8D_22. All rights reserved.</div>
+</footer>
+
+<dialog id="lb" aria-label="Foto Nirmana"><button type="button" id="lbClose" aria-label="Tutup">×</button><img src="Assets/Images/nirmana-op-art.jpg" alt="Karya nirmana Op Art"><p>Nirmana Project · Op Art (Optical Art)</p></dialog>
+<div id="toast" role="status"></div>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  var intro=document.getElementById('intro');
+  function hide(){intro.classList.add('done')}
+  document.getElementById('skipIntro').addEventListener('click',hide);
+  setTimeout(hide,2000);
+
+  var btn=document.getElementById('modeBtn');
+  var mq=window.matchMedia('(prefers-color-scheme: dark)');
+  function isDark(){var t=root.getAttribute('data-theme');return t?t==='dark':mq.matches;}
+  function label(){var d=isDark();btn.textContent=d?'☀ Mode Terang':'☾ Mode Gelap';btn.setAttribute('aria-pressed',String(d));}
+  btn.addEventListener('click',function(){root.setAttribute('data-theme',isDark()?'light':'dark');label();});
+  label();
+
+  var tt;
+  function toast(m){var t=document.getElementById('toast');t.textContent=m;t.style.opacity=1;clearTimeout(tt);tt=setTimeout(function(){t.style.opacity=0},3000);}
+
+  var lb=document.getElementById('lb');
+  document.querySelectorAll('[data-lightbox]').forEach(function(a){
+    a.addEventListener('click',function(e){e.preventDefault();if(lb.showModal)lb.showModal();});
+  });
+  document.getElementById('lbClose').addEventListener('click',function(){lb.close();});
+  lb.addEventListener('click',function(e){if(e.target===lb)lb.close();});
+})();
+</script>
+</body>
+</html>
